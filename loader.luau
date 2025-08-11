@@ -42,5 +42,3 @@ keyTab:CreateButton({
         end
     end,
 })
-
-keyはNexora1107
